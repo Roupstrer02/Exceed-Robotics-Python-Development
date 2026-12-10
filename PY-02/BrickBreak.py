@@ -43,17 +43,6 @@ for i in range(10):
 player = pg.Rect(325,500,150,25)
 
 #GameOver global vars
-<<<<<<< Updated upstream
-def control():
-    keys = pg.key.get_pressed()
-
-    if keys[pg.K_a] == True:
-        player.x -= playerspeed
-    if keys[pg.K_d] == True:
-        player.x += playerspeed
-
-def drawEverything():
-=======
 
 def MainMenu():
     global state
@@ -83,30 +72,18 @@ def Game():
         player.x += 10
 
     #drawing
->>>>>>> Stashed changes
     screen.fill(black)
 
     for brick in bricks:
         pg.draw.rect(screen, red, brick)
-<<<<<<< Updated upstream
     
     pg.draw.rect(screen, green, player)
     pg.draw.rect(screen, aqua, ball)
     pg.display.flip()
 
-=======
-
-    pg.draw.rect(screen, green, player)
-    pg.display.flip()
-
-def GameOver():
-    pass
-
->>>>>>> Stashed changes
 while True:
     #player inputs
     pg.event.pump()
-    control()
 
     #game logic
     if player.colliderect(ball):
